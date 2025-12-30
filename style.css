@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #eaf4fb;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 300px;
+  border-right: 1px solid #ddd;
+  background: #f6fbff;
+}
+
+.search-box {
+  padding: 10px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.chat-list {
+  list-style: none;
+}
+
+.chat-list li {
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.chat-list li:hover,
+.chat-list .active {
+  background: #e3f2ff;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #90caf9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+}
+
+.chat-info h4 {
+  font-size: 14px;
+}
+
+.chat-info p {
+  font-size: 12px;
+  color: gray;
+}
+
+/* CHAT */
+.chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.hidden {
+  display: none;
+}
+
+.chat-header {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg {
+  max-width: 60%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+.msg.left {
+  background: #e3f2fd;
+  align-self: flex-start;
+}
+
+.msg.right {
+  background: #64b5f6;
+  color: white;
+  align-self: flex-end;
+}
+
+.input-area {
+  padding: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.input-area input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+.input-area input:focus {
+  outline: none;
+  border-color: #64b5f6;
+}
+
+.icons {
+  font-size: 18px;
+  display: flex;
+  gap: 15px; /* space between voice and video */
+}
+
+.icons i {
+  cursor: pointer;
+  color: #555;
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- LEFT -->
+  <aside class="sidebar">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search..." />
+    </div>
+
+    <ul class="chat-list" id="chatList"></ul>
+  </aside>
+
+  <!-- RIGHT -->
+  <main class="chat hidden" id="chatBox">
+    <header class="chat-header">
+      <div class="user">
+        <div class="avatar" id="chatAvatar"></div>
+        <div>
+          <h4 id="chatName"></h4>
+          <p id="chatStatus"></p>
+        </div>
+      </div>
+      <div class="icons">
+        📞 🎥
+      </div>
+    </header>
+
+    <div class="messages" id="messages"></div>
+
+    <div class="input-area">
+      <input id="messageInput" type="text" placeholder="Type message here" />
+    </div>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
